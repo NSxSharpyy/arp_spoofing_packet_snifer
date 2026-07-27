@@ -92,7 +92,11 @@ Plaintext
 [DEBUG] Received ARP Response from IP: 10.59.152.30 | MAC: 5c:b4:7e:3b:85:d0
 
 [!!!] ⚠️ ALERT: ARP SPOOFING DETECTED ⚠️ [!!!]
+
+
 [*] IP Address: 10.59.152.30
+
 [*] Real MAC Address: 5c:b4:7e:3b:85:d0
+
 [*] Fake MAC Address (HACKER): aa:bb:cc:dd:ee:ff
 ----------------------------------------
